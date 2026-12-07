@@ -1,6 +1,6 @@
 ﻿using AdventOfCode2026.Days;
 
-Solve(5, Day5.Solve1, Day5.Solve2);
+Solve(6, Day6.Solve1, Day6.Solve2);
 
 static void Solve(int day, Func<string[], object> solver1, Func<string[], object> solver2)
 {
